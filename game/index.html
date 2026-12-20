@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Skimmer — Ring Runner of the Glass Coast</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Aurora Skimmer flight game canvas"></canvas>
+  <section id="briefing" aria-label="Mission briefing">
+    <p class="eyebrow">GLASS COAST AIR CLUB · SORTIE 7</p>
+    <h1>Aurora Skimmer</h1>
+    <p class="sub">Thread the dawn rings, skim the lighthouse, then grease the landing before the fuel gauge calls your bluff.</p>
+    <div class="keys">
+      <span><b>Mouse / WASD / Arrows</b> steer</span>
+      <span><b>Shift / Ctrl</b> throttle</span>
+      <span><b>F</b> flaps</span><span><b>G</b> gear</span>
+      <span><b>C</b> cockpit</span><span><b>Space</b> air brake</span>
+      <span><b>P</b> pause</span><span><b>R</b> restart</span><span><b>M</b> sound</span>
+    </div>
+    <button id="launch" type="button">Take the controls</button>
+    <p class="fine">Autopilot is flying the opening approach. Click or press Enter when you are ready — the rings will not wait.</p>
+  </section>
+  <div id="toast" role="status" aria-live="polite"></div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
